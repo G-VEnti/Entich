@@ -3,8 +3,10 @@
     function openHTML ($id = "", $title ="ENTIch")
     {
         $login = "<a href=\"login.php\">Login/Registro</a>";
+        $dashboard = "";
         if (isset($_SESSION["id_user"])) {
             $login = "<a href=\"logout.php\">Logout</a>";
+            $dashboard = "<li><a href=\"dashboard.php\">Dashboard</a></li>";
         }
 
         echo <<<EOD
@@ -21,6 +23,7 @@
                             <li><a href="games.php">Juegos</a></li>
                             <li><a href="people.php">Gente</a></li>
                             <li><a href="posts.php">Posts</a></li>
+                            {$dashboard}
                             <li>{$login}</li>
                         </menu>
                     </nav>

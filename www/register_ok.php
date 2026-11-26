@@ -2,7 +2,7 @@
 
     require_once("template.php");
 
-    openHTML("login", "ENTIch - Login/Registro");
+    openHTML("register_ok", "ENTIch - Registro completado");
     
         $content = <<<EOD
         <h2>Registro completado!</h2>
