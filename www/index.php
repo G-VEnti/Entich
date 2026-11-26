@@ -1,10 +1,11 @@
 <?php
+    session_start();
 
     require_once("template.php");
 
     openHTML("home", "ENTIch - Portada");
 
-    $data = <<<EOD
+    $content = <<<EOD
         <section id"hero">
             <h2>Juego destacado</h2>
                 <article>
@@ -29,7 +30,7 @@
         </section>
 EOD;
 
-    writeMain($data);
+    writeMain($content);
 
     closeHTML();
 
